@@ -1,4 +1,4 @@
-# mini-rag
+# mini-rag by Ahmed Ashraf
 
 This is a minimal implementation of the RAG model for question answering.
 
